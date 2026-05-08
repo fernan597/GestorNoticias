@@ -1,0 +1,1 @@
+__ci_last_regenerate|i:1778256752;id_usuario|s:2:"14";nombre|s:4:"user";email|s:16:"user14@gmail.com";contraseña|s:60:"$2y$10$OofWHJLMnR3z3hOhFwJMguPtQ3X2RY3DkTfdIG3NtKqfkJPmNNseW";_ci_previous_url|s:62:"http://localhost/codeigniter4/public/index.php/validar_noticia";error|s:37:"Ya existe una noticia con ese título";__ci_vars|a:1:{s:5:"error";s:3:"old";}

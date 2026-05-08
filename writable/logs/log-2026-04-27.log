@@ -1,0 +1,515 @@
+DEBUG - 2026-04-27 00:00:38 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-27 00:00:45 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-27 00:00:46 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-27 00:00:54 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2026-04-27 00:00:54 --> Error: Class "App\Controllers\usuarioModel" not found
+[Method: GET, Route: historial_noticia/10]
+in APPPATH\Controllers\HistorialController.php on line 15.
+ 1 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\HistorialController->mostrarHistorial('10')
+ 2 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\HistorialController))
+ 3 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2026-04-27 00:01:20 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2026-04-27 00:01:20 --> ErrorException: Undefined array key "estadoAnt"
+[Method: GET, Route: historial_noticia/10]
+in APPPATH\Controllers\HistorialController.php on line 24.
+ 1 APPPATH\Controllers\HistorialController.php(24): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "estadoAnt"', 'C:\\xampp\\htdocs\\codeigniter4\\app\\Controllers\\HistorialController.php', 24)
+ 2 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\HistorialController->mostrarHistorial('10')
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\HistorialController))
+ 4 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2026-04-27 00:01:53 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2026-04-27 00:01:53 --> ErrorException: Undefined array key "estado_anterio"
+[Method: GET, Route: historial_noticia/10]
+in APPPATH\Controllers\HistorialController.php on line 24.
+ 1 APPPATH\Controllers\HistorialController.php(24): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "estado_anterio"', 'C:\\xampp\\htdocs\\codeigniter4\\app\\Controllers\\HistorialController.php', 24)
+ 2 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\HistorialController->mostrarHistorial('10')
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\HistorialController))
+ 4 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2026-04-27 00:02:02 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2026-04-27 00:02:03 --> Error: Cannot use object of type App\Models\UsuarioModel as array
+[Method: GET, Route: historial_noticia/10]
+in APPPATH\Views\historial_noticia.php on line 79.
+ 1 SYSTEMPATH\View\View.php(240): include()
+ 2 SYSTEMPATH\View\View.php(243): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 3 SYSTEMPATH\Common.php(1250): CodeIgniter\View\View->render('historial_noticia', [], true)
+ 4 APPPATH\Controllers\HistorialController.php(29): view('historial_noticia', [...])
+ 5 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\HistorialController->mostrarHistorial('10')
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\HistorialController))
+ 7 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2026-04-27 00:03:16 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2026-04-27 00:03:16 --> Error: Cannot use object of type App\Models\UsuarioModel as array
+[Method: GET, Route: historial_noticia/10]
+in APPPATH\Views\historial_noticia.php on line 79.
+ 1 SYSTEMPATH\View\View.php(240): include()
+ 2 SYSTEMPATH\View\View.php(243): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 3 SYSTEMPATH\Common.php(1250): CodeIgniter\View\View->render('historial_noticia', [], true)
+ 4 APPPATH\Controllers\HistorialController.php(30): view('historial_noticia', [...])
+ 5 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\HistorialController->mostrarHistorial('10')
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\HistorialController))
+ 7 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2026-04-27 00:04:28 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2026-04-27 00:04:28 --> Error: Object of class App\Models\UsuarioModel could not be converted to string
+[Method: GET, Route: historial_noticia/10]
+in APPPATH\Views\historial_noticia.php on line 79.
+ 1 SYSTEMPATH\View\View.php(240): include()
+ 2 SYSTEMPATH\View\View.php(243): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 3 SYSTEMPATH\Common.php(1250): CodeIgniter\View\View->render('historial_noticia', [], true)
+ 4 APPPATH\Controllers\HistorialController.php(30): view('historial_noticia', [...])
+ 5 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\HistorialController->mostrarHistorial('10')
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\HistorialController))
+ 7 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2026-04-27 00:04:42 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2026-04-27 00:04:42 --> Error: Cannot use object of type App\Models\UsuarioModel as array
+[Method: GET, Route: historial_noticia/10]
+in APPPATH\Views\historial_noticia.php on line 79.
+ 1 SYSTEMPATH\View\View.php(240): include()
+ 2 SYSTEMPATH\View\View.php(243): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 3 SYSTEMPATH\Common.php(1250): CodeIgniter\View\View->render('historial_noticia', [], true)
+ 4 APPPATH\Controllers\HistorialController.php(30): view('historial_noticia', [...])
+ 5 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\HistorialController->mostrarHistorial('10')
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\HistorialController))
+ 7 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2026-04-27 00:06:19 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2026-04-27 00:06:19 --> Error: Object of class App\Models\UsuarioModel could not be converted to string
+[Method: GET, Route: historial_noticia/10]
+in APPPATH\Views\historial_noticia.php on line 79.
+ 1 SYSTEMPATH\View\View.php(240): include()
+ 2 SYSTEMPATH\View\View.php(243): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 3 SYSTEMPATH\Common.php(1250): CodeIgniter\View\View->render('historial_noticia', [], true)
+ 4 APPPATH\Controllers\HistorialController.php(31): view('historial_noticia', [...])
+ 5 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\HistorialController->mostrarHistorial('10')
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\HistorialController))
+ 7 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2026-04-27 00:07:41 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2026-04-27 00:07:41 --> Error: Object of class App\Models\UsuarioModel could not be converted to string
+[Method: GET, Route: historial_noticia/10]
+in APPPATH\Views\historial_noticia.php on line 79.
+ 1 SYSTEMPATH\View\View.php(240): include()
+ 2 SYSTEMPATH\View\View.php(243): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 3 SYSTEMPATH\Common.php(1250): CodeIgniter\View\View->render('historial_noticia', [], true)
+ 4 APPPATH\Controllers\HistorialController.php(32): view('historial_noticia', [...])
+ 5 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\HistorialController->mostrarHistorial('10')
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\HistorialController))
+ 7 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2026-04-27 00:11:14 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2026-04-27 00:11:14 --> ErrorException: Attempt to read property "nombre_usuario" on array
+[Method: GET, Route: historial_noticia/10]
+in APPPATH\Views\historial_noticia.php on line 79.
+ 1 APPPATH\Views\historial_noticia.php(79): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Attempt to read property "nombre_usuario" on array', 'C:\\xampp\\htdocs\\codeigniter4\\app\\Views\\historial_noticia.php', 79)
+ 2 SYSTEMPATH\View\View.php(240): include('C:\\xampp\\htdocs\\codeigniter4\\app\\Views\\historial_noticia.php')
+ 3 SYSTEMPATH\View\View.php(243): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1250): CodeIgniter\View\View->render('historial_noticia', [], true)
+ 5 APPPATH\Controllers\HistorialController.php(32): view('historial_noticia', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\HistorialController->mostrarHistorial('10')
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\HistorialController))
+ 8 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2026-04-27 00:11:50 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2026-04-27 00:11:50 --> Error: Object of class App\Models\UsuarioModel could not be converted to string
+[Method: GET, Route: historial_noticia/10]
+in APPPATH\Views\historial_noticia.php on line 79.
+ 1 SYSTEMPATH\View\View.php(240): include()
+ 2 SYSTEMPATH\View\View.php(243): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 3 SYSTEMPATH\Common.php(1250): CodeIgniter\View\View->render('historial_noticia', [], true)
+ 4 APPPATH\Controllers\HistorialController.php(32): view('historial_noticia', [...])
+ 5 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\HistorialController->mostrarHistorial('10')
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\HistorialController))
+ 7 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2026-04-27 00:16:16 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2026-04-27 00:16:17 --> ErrorException: Undefined variable $historial
+[Method: GET, Route: historial_noticia/10]
+in APPPATH\Views\historial_noticia.php on line 78.
+ 1 APPPATH\Views\historial_noticia.php(78): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $historial', 'C:\\xampp\\htdocs\\codeigniter4\\app\\Views\\historial_noticia.php', 78)
+ 2 SYSTEMPATH\View\View.php(240): include('C:\\xampp\\htdocs\\codeigniter4\\app\\Views\\historial_noticia.php')
+ 3 SYSTEMPATH\View\View.php(243): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1250): CodeIgniter\View\View->render('historial_noticia', [], true)
+ 5 APPPATH\Controllers\HistorialController.php(32): view('historial_noticia', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\HistorialController->mostrarHistorial('10')
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\HistorialController))
+ 8 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2026-04-27 00:17:09 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2026-04-27 00:17:09 --> ErrorException: Undefined variable $historial
+[Method: GET, Route: historial_noticia/10]
+in APPPATH\Views\historial_noticia.php on line 78.
+ 1 APPPATH\Views\historial_noticia.php(78): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $historial', 'C:\\xampp\\htdocs\\codeigniter4\\app\\Views\\historial_noticia.php', 78)
+ 2 SYSTEMPATH\View\View.php(240): include('C:\\xampp\\htdocs\\codeigniter4\\app\\Views\\historial_noticia.php')
+ 3 SYSTEMPATH\View\View.php(243): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1250): CodeIgniter\View\View->render('historial_noticia', [], true)
+ 5 APPPATH\Controllers\HistorialController.php(32): view('historial_noticia', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\HistorialController->mostrarHistorial('10')
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\HistorialController))
+ 8 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2026-04-27 00:17:50 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2026-04-27 00:17:50 --> ErrorException: Undefined variable $historial
+[Method: GET, Route: historial_noticia/10]
+in APPPATH\Views\historial_noticia.php on line 78.
+ 1 APPPATH\Views\historial_noticia.php(78): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $historial', 'C:\\xampp\\htdocs\\codeigniter4\\app\\Views\\historial_noticia.php', 78)
+ 2 SYSTEMPATH\View\View.php(240): include('C:\\xampp\\htdocs\\codeigniter4\\app\\Views\\historial_noticia.php')
+ 3 SYSTEMPATH\View\View.php(243): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1250): CodeIgniter\View\View->render('historial_noticia', [], true)
+ 5 APPPATH\Controllers\HistorialController.php(32): view('historial_noticia', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\HistorialController->mostrarHistorial('10')
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\HistorialController))
+ 8 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2026-04-27 00:18:10 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2026-04-27 00:18:10 --> Error: Object of class App\Models\UsuarioModel could not be converted to string
+[Method: GET, Route: historial_noticia/10]
+in APPPATH\Views\historial_noticia.php on line 79.
+ 1 SYSTEMPATH\View\View.php(240): include()
+ 2 SYSTEMPATH\View\View.php(243): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 3 SYSTEMPATH\Common.php(1250): CodeIgniter\View\View->render('historial_noticia', [], true)
+ 4 APPPATH\Controllers\HistorialController.php(32): view('historial_noticia', [...])
+ 5 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\HistorialController->mostrarHistorial('10')
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\HistorialController))
+ 7 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2026-04-27 00:19:49 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2026-04-27 00:19:49 --> Error: Object of class App\Models\UsuarioModel could not be converted to string
+[Method: GET, Route: historial_noticia/10]
+in APPPATH\Views\historial_noticia.php on line 79.
+ 1 SYSTEMPATH\View\View.php(240): include()
+ 2 SYSTEMPATH\View\View.php(243): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 3 SYSTEMPATH\Common.php(1250): CodeIgniter\View\View->render('historial_noticia', [], true)
+ 4 APPPATH\Controllers\HistorialController.php(32): view('historial_noticia', [...])
+ 5 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\HistorialController->mostrarHistorial('10')
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\HistorialController))
+ 7 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2026-04-27 00:21:44 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2026-04-27 00:21:44 --> Error: Class "App\Controllers\usuarioModel" not found
+[Method: GET, Route: historial_noticia/10]
+in APPPATH\Controllers\HistorialController.php on line 15.
+ 1 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\HistorialController->mostrarHistorial('10')
+ 2 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\HistorialController))
+ 3 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2026-04-27 00:22:12 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2026-04-27 00:22:12 --> ErrorException: Undefined array key "nombre_usuario"
+[Method: GET, Route: historial_noticia/10]
+in APPPATH\Views\historial_noticia.php on line 79.
+ 1 APPPATH\Views\historial_noticia.php(79): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "nombre_usuario"', 'C:\\xampp\\htdocs\\codeigniter4\\app\\Views\\historial_noticia.php', 79)
+ 2 SYSTEMPATH\View\View.php(240): include('C:\\xampp\\htdocs\\codeigniter4\\app\\Views\\historial_noticia.php')
+ 3 SYSTEMPATH\View\View.php(243): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1250): CodeIgniter\View\View->render('historial_noticia', [], true)
+ 5 APPPATH\Controllers\HistorialController.php(23): view('historial_noticia', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\HistorialController->mostrarHistorial('10')
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\HistorialController))
+ 8 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2026-04-27 00:22:37 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-27 00:49:25 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-27 00:49:25 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-27 00:49:33 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-27 00:49:33 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-27 00:49:38 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-27 00:50:39 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-27 00:51:25 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-27 00:51:26 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-27 00:51:34 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-27 00:51:34 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-27 00:51:37 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-27 00:54:28 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2026-04-27 00:54:28 --> Unknown column 'historial_noticias.id_estado' in 'on clause'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 300.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(300): mysqli->query('SELECT `historial_noticias`.*, `usuarios`.`nombre`, `estado`
+FROM `historial_noticias`
+JOIN `usuarios` ON `usuarios`.`id_usuario` = `historial_noticias`.`id_usuario`
+JOIN `estados` ON `estados`.`id_estado` = `historial_noticias`.`id_estado`
+WHERE `id_noticia` = \'22\'', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(910): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `historial_noticias`.*, `usuarios`.`nombre`, `estado`
+FROM `historial_noticias`
+JOIN `usuarios` ON `usuarios`.`id_usuario` = `historial_noticias`.`id_usuario`
+JOIN `estados` ON `estados`.`id_estado` = `historial_noticias`.`id_estado`
+WHERE `id_noticia` = \'22\'')
+ 3 SYSTEMPATH\Database\BaseConnection.php(827): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `historial_noticias`.*, `usuarios`.`nombre`, `estado`
+FROM `historial_noticias`
+JOIN `usuarios` ON `usuarios`.`id_usuario` = `historial_noticias`.`id_usuario`
+JOIN `estados` ON `estados`.`id_estado` = `historial_noticias`.`id_estado`
+WHERE `id_noticia` = \'22\'')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `historial_noticias`.*, `usuarios`.`nombre`, `estado`
+FROM `historial_noticias`
+JOIN `usuarios` ON `usuarios`.`id_usuario` = `historial_noticias`.`id_usuario`
+JOIN `estados` ON `estados`.`id_estado` = `historial_noticias`.`id_estado`
+WHERE `id_noticia` = :id_noticia:', [...], false)
+ 5 SYSTEMPATH\Model.php(253): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH\BaseModel.php(676): CodeIgniter\Model->doFindAll(0, 0)
+ 7 APPPATH\Models\historialNoticiasModel.php(29): CodeIgniter\BaseModel->findAll()
+ 8 APPPATH\Controllers\HistorialController.php(18): App\Models\HistorialNoticiasModel->mostrarHistorial('22')
+ 9 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\HistorialController->mostrarHistorial('22')
+10 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\HistorialController))
+11 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+12 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+13 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+14 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-04-27 00:54:28 --> CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'historial_noticias.id_estado' in 'on clause'
+[Method: GET, Route: historial_noticia/22]
+in SYSTEMPATH\Database\BaseConnection.php on line 865.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `historial_noticias`.*, `usuarios`.`nombre`, `estado`
+FROM `historial_noticias`
+JOIN `usuarios` ON `usuarios`.`id_usuario` = `historial_noticias`.`id_usuario`
+JOIN `estados` ON `estados`.`id_estado` = `historial_noticias`.`id_estado`
+WHERE `id_noticia` = :id_noticia:', [...], false)
+ 2 SYSTEMPATH\Model.php(253): CodeIgniter\Database\BaseBuilder->get()
+ 3 SYSTEMPATH\BaseModel.php(676): CodeIgniter\Model->doFindAll(0, 0)
+ 4 APPPATH\Models\historialNoticiasModel.php(29): CodeIgniter\BaseModel->findAll()
+ 5 APPPATH\Controllers\HistorialController.php(18): App\Models\HistorialNoticiasModel->mostrarHistorial('22')
+ 6 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\HistorialController->mostrarHistorial('22')
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\HistorialController))
+ 8 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-04-27 00:54:28 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'historial_noticias.id_estado' in 'on clause'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 310.
+ 1 SYSTEMPATH\Database\BaseConnection.php(910): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `historial_noticias`.*, `usuarios`.`nombre`, `estado`
+FROM `historial_noticias`
+JOIN `usuarios` ON `usuarios`.`id_usuario` = `historial_noticias`.`id_usuario`
+JOIN `estados` ON `estados`.`id_estado` = `historial_noticias`.`id_estado`
+WHERE `id_noticia` = \'22\'')
+ 2 SYSTEMPATH\Database\BaseConnection.php(827): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `historial_noticias`.*, `usuarios`.`nombre`, `estado`
+FROM `historial_noticias`
+JOIN `usuarios` ON `usuarios`.`id_usuario` = `historial_noticias`.`id_usuario`
+JOIN `estados` ON `estados`.`id_estado` = `historial_noticias`.`id_estado`
+WHERE `id_noticia` = \'22\'')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `historial_noticias`.*, `usuarios`.`nombre`, `estado`
+FROM `historial_noticias`
+JOIN `usuarios` ON `usuarios`.`id_usuario` = `historial_noticias`.`id_usuario`
+JOIN `estados` ON `estados`.`id_estado` = `historial_noticias`.`id_estado`
+WHERE `id_noticia` = :id_noticia:', [...], false)
+ 4 SYSTEMPATH\Model.php(253): CodeIgniter\Database\BaseBuilder->get()
+ 5 SYSTEMPATH\BaseModel.php(676): CodeIgniter\Model->doFindAll(0, 0)
+ 6 APPPATH\Models\historialNoticiasModel.php(29): CodeIgniter\BaseModel->findAll()
+ 7 APPPATH\Controllers\HistorialController.php(18): App\Models\HistorialNoticiasModel->mostrarHistorial('22')
+ 8 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\HistorialController->mostrarHistorial('22')
+ 9 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\HistorialController))
+10 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-04-27 00:54:28 --> [Caused by] mysqli_sql_exception: Unknown column 'historial_noticias.id_estado' in 'on clause'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 300.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(300): mysqli->query('SELECT `historial_noticias`.*, `usuarios`.`nombre`, `estado`
+FROM `historial_noticias`
+JOIN `usuarios` ON `usuarios`.`id_usuario` = `historial_noticias`.`id_usuario`
+JOIN `estados` ON `estados`.`id_estado` = `historial_noticias`.`id_estado`
+WHERE `id_noticia` = \'22\'', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(910): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `historial_noticias`.*, `usuarios`.`nombre`, `estado`
+FROM `historial_noticias`
+JOIN `usuarios` ON `usuarios`.`id_usuario` = `historial_noticias`.`id_usuario`
+JOIN `estados` ON `estados`.`id_estado` = `historial_noticias`.`id_estado`
+WHERE `id_noticia` = \'22\'')
+ 3 SYSTEMPATH\Database\BaseConnection.php(827): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `historial_noticias`.*, `usuarios`.`nombre`, `estado`
+FROM `historial_noticias`
+JOIN `usuarios` ON `usuarios`.`id_usuario` = `historial_noticias`.`id_usuario`
+JOIN `estados` ON `estados`.`id_estado` = `historial_noticias`.`id_estado`
+WHERE `id_noticia` = \'22\'')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `historial_noticias`.*, `usuarios`.`nombre`, `estado`
+FROM `historial_noticias`
+JOIN `usuarios` ON `usuarios`.`id_usuario` = `historial_noticias`.`id_usuario`
+JOIN `estados` ON `estados`.`id_estado` = `historial_noticias`.`id_estado`
+WHERE `id_noticia` = :id_noticia:', [...], false)
+ 5 SYSTEMPATH\Model.php(253): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH\BaseModel.php(676): CodeIgniter\Model->doFindAll(0, 0)
+ 7 APPPATH\Models\historialNoticiasModel.php(29): CodeIgniter\BaseModel->findAll()
+ 8 APPPATH\Controllers\HistorialController.php(18): App\Models\HistorialNoticiasModel->mostrarHistorial('22')
+ 9 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\HistorialController->mostrarHistorial('22')
+10 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\HistorialController))
+11 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+12 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+13 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+14 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2026-04-27 00:56:02 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2026-04-27 00:56:02 --> Not unique table/alias: 'estados'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 300.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(300): mysqli->query('SELECT `historial_noticias`.*, `usuarios`.`nombre`, `estado`
+FROM `historial_noticias`
+JOIN `usuarios` ON `usuarios`.`id_usuario` = `historial_noticias`.`id_usuario`
+JOIN `estados` ON `estados`.`id_estado` = `historial_noticias`.`estado_anterior`
+JOIN `estados` ON `estados`.`id_estado` = `historial_noticias`.`estado_nuevo`
+WHERE `id_noticia` = \'22\'', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(910): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `historial_noticias`.*, `usuarios`.`nombre`, `estado`
+FROM `historial_noticias`
+JOIN `usuarios` ON `usuarios`.`id_usuario` = `historial_noticias`.`id_usuario`
+JOIN `estados` ON `estados`.`id_estado` = `historial_noticias`.`estado_anterior`
+JOIN `estados` ON `estados`.`id_estado` = `historial_noticias`.`estado_nuevo`
+WHERE `id_noticia` = \'22\'')
+ 3 SYSTEMPATH\Database\BaseConnection.php(827): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `historial_noticias`.*, `usuarios`.`nombre`, `estado`
+FROM `historial_noticias`
+JOIN `usuarios` ON `usuarios`.`id_usuario` = `historial_noticias`.`id_usuario`
+JOIN `estados` ON `estados`.`id_estado` = `historial_noticias`.`estado_anterior`
+JOIN `estados` ON `estados`.`id_estado` = `historial_noticias`.`estado_nuevo`
+WHERE `id_noticia` = \'22\'')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `historial_noticias`.*, `usuarios`.`nombre`, `estado`
+FROM `historial_noticias`
+JOIN `usuarios` ON `usuarios`.`id_usuario` = `historial_noticias`.`id_usuario`
+JOIN `estados` ON `estados`.`id_estado` = `historial_noticias`.`estado_anterior`
+JOIN `estados` ON `estados`.`id_estado` = `historial_noticias`.`estado_nuevo`
+WHERE `id_noticia` = :id_noticia:', [...], false)
+ 5 SYSTEMPATH\Model.php(253): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH\BaseModel.php(676): CodeIgniter\Model->doFindAll(0, 0)
+ 7 APPPATH\Models\historialNoticiasModel.php(30): CodeIgniter\BaseModel->findAll()
+ 8 APPPATH\Controllers\HistorialController.php(18): App\Models\HistorialNoticiasModel->mostrarHistorial('22')
+ 9 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\HistorialController->mostrarHistorial('22')
+10 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\HistorialController))
+11 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+12 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+13 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+14 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-04-27 00:56:02 --> CodeIgniter\Database\Exceptions\DatabaseException: Not unique table/alias: 'estados'
+[Method: GET, Route: historial_noticia/22]
+in SYSTEMPATH\Database\BaseConnection.php on line 865.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `historial_noticias`.*, `usuarios`.`nombre`, `estado`
+FROM `historial_noticias`
+JOIN `usuarios` ON `usuarios`.`id_usuario` = `historial_noticias`.`id_usuario`
+JOIN `estados` ON `estados`.`id_estado` = `historial_noticias`.`estado_anterior`
+JOIN `estados` ON `estados`.`id_estado` = `historial_noticias`.`estado_nuevo`
+WHERE `id_noticia` = :id_noticia:', [...], false)
+ 2 SYSTEMPATH\Model.php(253): CodeIgniter\Database\BaseBuilder->get()
+ 3 SYSTEMPATH\BaseModel.php(676): CodeIgniter\Model->doFindAll(0, 0)
+ 4 APPPATH\Models\historialNoticiasModel.php(30): CodeIgniter\BaseModel->findAll()
+ 5 APPPATH\Controllers\HistorialController.php(18): App\Models\HistorialNoticiasModel->mostrarHistorial('22')
+ 6 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\HistorialController->mostrarHistorial('22')
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\HistorialController))
+ 8 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-04-27 00:56:02 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Not unique table/alias: 'estados'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 310.
+ 1 SYSTEMPATH\Database\BaseConnection.php(910): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `historial_noticias`.*, `usuarios`.`nombre`, `estado`
+FROM `historial_noticias`
+JOIN `usuarios` ON `usuarios`.`id_usuario` = `historial_noticias`.`id_usuario`
+JOIN `estados` ON `estados`.`id_estado` = `historial_noticias`.`estado_anterior`
+JOIN `estados` ON `estados`.`id_estado` = `historial_noticias`.`estado_nuevo`
+WHERE `id_noticia` = \'22\'')
+ 2 SYSTEMPATH\Database\BaseConnection.php(827): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `historial_noticias`.*, `usuarios`.`nombre`, `estado`
+FROM `historial_noticias`
+JOIN `usuarios` ON `usuarios`.`id_usuario` = `historial_noticias`.`id_usuario`
+JOIN `estados` ON `estados`.`id_estado` = `historial_noticias`.`estado_anterior`
+JOIN `estados` ON `estados`.`id_estado` = `historial_noticias`.`estado_nuevo`
+WHERE `id_noticia` = \'22\'')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `historial_noticias`.*, `usuarios`.`nombre`, `estado`
+FROM `historial_noticias`
+JOIN `usuarios` ON `usuarios`.`id_usuario` = `historial_noticias`.`id_usuario`
+JOIN `estados` ON `estados`.`id_estado` = `historial_noticias`.`estado_anterior`
+JOIN `estados` ON `estados`.`id_estado` = `historial_noticias`.`estado_nuevo`
+WHERE `id_noticia` = :id_noticia:', [...], false)
+ 4 SYSTEMPATH\Model.php(253): CodeIgniter\Database\BaseBuilder->get()
+ 5 SYSTEMPATH\BaseModel.php(676): CodeIgniter\Model->doFindAll(0, 0)
+ 6 APPPATH\Models\historialNoticiasModel.php(30): CodeIgniter\BaseModel->findAll()
+ 7 APPPATH\Controllers\HistorialController.php(18): App\Models\HistorialNoticiasModel->mostrarHistorial('22')
+ 8 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\HistorialController->mostrarHistorial('22')
+ 9 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\HistorialController))
+10 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-04-27 00:56:02 --> [Caused by] mysqli_sql_exception: Not unique table/alias: 'estados'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 300.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(300): mysqli->query('SELECT `historial_noticias`.*, `usuarios`.`nombre`, `estado`
+FROM `historial_noticias`
+JOIN `usuarios` ON `usuarios`.`id_usuario` = `historial_noticias`.`id_usuario`
+JOIN `estados` ON `estados`.`id_estado` = `historial_noticias`.`estado_anterior`
+JOIN `estados` ON `estados`.`id_estado` = `historial_noticias`.`estado_nuevo`
+WHERE `id_noticia` = \'22\'', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(910): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `historial_noticias`.*, `usuarios`.`nombre`, `estado`
+FROM `historial_noticias`
+JOIN `usuarios` ON `usuarios`.`id_usuario` = `historial_noticias`.`id_usuario`
+JOIN `estados` ON `estados`.`id_estado` = `historial_noticias`.`estado_anterior`
+JOIN `estados` ON `estados`.`id_estado` = `historial_noticias`.`estado_nuevo`
+WHERE `id_noticia` = \'22\'')
+ 3 SYSTEMPATH\Database\BaseConnection.php(827): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `historial_noticias`.*, `usuarios`.`nombre`, `estado`
+FROM `historial_noticias`
+JOIN `usuarios` ON `usuarios`.`id_usuario` = `historial_noticias`.`id_usuario`
+JOIN `estados` ON `estados`.`id_estado` = `historial_noticias`.`estado_anterior`
+JOIN `estados` ON `estados`.`id_estado` = `historial_noticias`.`estado_nuevo`
+WHERE `id_noticia` = \'22\'')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `historial_noticias`.*, `usuarios`.`nombre`, `estado`
+FROM `historial_noticias`
+JOIN `usuarios` ON `usuarios`.`id_usuario` = `historial_noticias`.`id_usuario`
+JOIN `estados` ON `estados`.`id_estado` = `historial_noticias`.`estado_anterior`
+JOIN `estados` ON `estados`.`id_estado` = `historial_noticias`.`estado_nuevo`
+WHERE `id_noticia` = :id_noticia:', [...], false)
+ 5 SYSTEMPATH\Model.php(253): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH\BaseModel.php(676): CodeIgniter\Model->doFindAll(0, 0)
+ 7 APPPATH\Models\historialNoticiasModel.php(30): CodeIgniter\BaseModel->findAll()
+ 8 APPPATH\Controllers\HistorialController.php(18): App\Models\HistorialNoticiasModel->mostrarHistorial('22')
+ 9 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\HistorialController->mostrarHistorial('22')
+10 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\HistorialController))
+11 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+12 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+13 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+14 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2026-04-27 00:57:38 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2026-04-27 00:57:38 --> ErrorException: Undefined array key "estado"
+[Method: GET, Route: historial_noticia/22]
+in APPPATH\Views\historial_noticia.php on line 81.
+ 1 APPPATH\Views\historial_noticia.php(81): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "estado"', 'C:\\xampp\\htdocs\\codeigniter4\\app\\Views\\historial_noticia.php', 81)
+ 2 SYSTEMPATH\View\View.php(240): include('C:\\xampp\\htdocs\\codeigniter4\\app\\Views\\historial_noticia.php')
+ 3 SYSTEMPATH\View\View.php(243): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1250): CodeIgniter\View\View->render('historial_noticia', [], true)
+ 5 APPPATH\Controllers\HistorialController.php(25): view('historial_noticia', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\HistorialController->mostrarHistorial('22')
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\HistorialController))
+ 8 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2026-04-27 00:57:53 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-27 23:29:26 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-27 23:29:26 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-27 23:29:42 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-27 23:29:43 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-27 23:32:20 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-27 23:33:37 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-27 23:34:09 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-27 23:34:38 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-27 23:35:19 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
